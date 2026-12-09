@@ -2,7 +2,7 @@
 schema_version: 1
 
 context:
-  version: "4.67.21"
+  version: "4.68.0"
   python_check_max: "3.15"
   unlink_tests: docs/test_manpage.py
 
@@ -12,7 +12,7 @@ package:
 
 source:
   - url: https://files.pythonhosted.org/packages/source/t/tox/tox-${{ version }}.tar.gz
-    sha256: 4ba07e0fba341e3b16740fd227282bbb7098b856eafab6ee2d20140cff4d77c0
+    sha256: a095223adfe4aa5acad5eafe9b18852fad2bcd28eb24e5ecf31bd3427198e80a
   - url: https://raw.githubusercontent.com/tox-dev/tox/refs/tags/${{ version }}/docs/man/tox.1.rst
     sha256: 62b70e6349f4ef88ee8f2423aba78ccf1da979c9d71ae6fdc903f2beb9562abd
     target_directory: docs/man
@@ -43,7 +43,7 @@ requirements:
     - packaging >=26
     - platformdirs >=4.9.4
     - pluggy >=1.6
-    - pyproject-api >=1.10
+    - pyproject-api >=1.12
     - python >=${{ python_min }}
     - python-discovery >=1.9
     - tomli-w >=1.2
