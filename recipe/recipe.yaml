@@ -43,7 +43,7 @@ requirements:
     - packaging >=26
     - platformdirs >=4.9.4
     - pluggy >=1.6
-    - pyproject-api >=1.10
+    - pyproject-api >=1.12
     - python >=${{ python_min }}
     - python-discovery >=1.9
     - tomli-w >=1.2
