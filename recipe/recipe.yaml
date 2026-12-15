@@ -36,6 +36,7 @@ requirements:
     - pip
     - python ${{ python_min }}.*
     - python-sbom >=0.1.2
+    - python-sbom-backend >=0.1
   run:
     - cachetools >=7.0.3
     - colorama >=0.4.6
