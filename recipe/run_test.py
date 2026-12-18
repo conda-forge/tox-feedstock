@@ -121,6 +121,11 @@ SKIPS += [
     "(provision_requirement_entry_cannot_change_lines and line-break)",
 ]
 
+SKIPS += [
+    #: hotfixed after https://github.com/conda-forge/tox-feedstock/pull/296
+    "pip_seeder_debug_redacts_secret_env_vars",
+]
+
 SKIP_OR = " or ".join(SKIPS)
 K = ["-k", f"not ({SKIP_OR})"]
 
